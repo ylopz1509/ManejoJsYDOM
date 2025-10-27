@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <script>
+        function cambiarColor(){
+            const textos = document.getElementsByClassName('nota');
+            for(let i = 0; i < textos.length; i++){
+                textos[i].style.color = "green";
+            }
+        }
+    </script>
+</head>
+<body>
+    <p class="nota">Primer párrafo</p>
+    <p class="nota">Segundo párrafo</p>
+    <p class="nota">Tercer párrafo</p>
+    <input type="button" value="Cambiar color" onclick="cambiarColor()">
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4</title>
+    <script>
+        function cambiarFondo(){
+            const zonas = document.querySelectorAll('section');
+            for(let i = 0; i < zonas.length; i++){
+                zonas[i].style.backgroundColor = "green";
+            }
+        }
+    </script>
+</head>
+<body>
+    <section>Sección 1</section>
+    <section>Sección 2</section>
+    <section>Sección 3</section>
+    <input type="button" value="Cambiar fondo" onclick="cambiarFondo()">
+</body>
+</html>
